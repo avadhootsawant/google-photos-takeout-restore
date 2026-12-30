@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Personal Google Takeout data — never commit these
+*.zip
+_extracted/
+Restored/
+Takeout/
+
+# Common OS files
+.DS_Store
+Thumbs.db
+desktop.ini
